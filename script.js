@@ -15,6 +15,7 @@ const originalImages = [
   ['cakes','עוגת יום הולדת ורודה','https://files.cdn-files-a.com/uploads/12262818/800_6acbbdd64132b.png'],
   ['cakes','עוגת יום הולדת עם סרט שחור','https://files.cdn-files-a.com/uploads/12262818/800_6acbbdd645414.png'],
   ['cakes','עוגת בת מצווה','https://files.cdn-files-a.com/uploads/12262818/800_6acbbdd647ade.png'],
+  ['cakes','עוגת המלכה עם כתר ופרחים צבעוניים','images/queen-cake.png','portrait-image'],
   // לב מתפוצץ
   ['heart','לב מתפוצץ במארז לבן','https://files.cdn-files-a.com/uploads/12262818/800_6a560f1eb1c73.png'],
   ['heart','לב מתפוצץ במארז כחול','https://files.cdn-files-a.com/uploads/12262818/800_6a560f1eb3bd5.png'],
@@ -37,6 +38,7 @@ const originalImages = [
   ['desserts','קינוחי שוקולד אישיים','https://files.cdn-files-a.com/uploads/12262818/800_6a5644f83e9ba.png'],
   ['desserts','עוגת מוס ורודה','https://files.cdn-files-a.com/uploads/12262818/800_6a5647a25cd12.png'],
   ['desserts','מקרונים ורודים','https://files.cdn-files-a.com/uploads/12262818/800_6a5e111b38809.png'],
+  ['desserts','מגדל מקרונים בקונוס','images/macaron-cone.png','portrait-image'],
   ['desserts','מיני פחזניות וקינוחים','https://files.cdn-files-a.com/uploads/12262818/800_6a8383e48fc1d.png'],
   ['desserts','מגש בראוניז ומאפים','https://files.cdn-files-a.com/uploads/12262818/800_6a8383e492a3f.png'],
   ['desserts','עוגת מוס שוקולד','https://files.cdn-files-a.com/uploads/12262818/800_6a9ac1e602e65.png'],
@@ -71,7 +73,7 @@ const lightboxImage = lightbox.querySelector('img');
 const lightboxCaption = lightbox.querySelector('p');
 function renderGallery(filter='all') {
   visibleItems = originalImages.filter(item => filter === 'all' || item[0] === filter);
-  grid.innerHTML = visibleItems.map((item,index) => `<figure class="gallery-item ${index === 0 ? 'featured' : ''}" data-index="${index}" tabindex="0"><img loading="lazy" src="${item[2]}" alt="${item[1]}"><figcaption>${item[1]}</figcaption></figure>`).join('');
+  grid.innerHTML = visibleItems.map((item,index) => `<figure class="gallery-item ${item[3] || ''} ${index === 0 ? 'featured' : ''}" data-index="${index}" tabindex="0"><img loading="lazy" src="${item[2]}" alt="${item[1]}"><figcaption>${item[1]}</figcaption></figure>`).join('');
   grid.querySelectorAll('.gallery-item').forEach(card => {
     card.addEventListener('click', () => openLightbox(Number(card.dataset.index)));
     card.addEventListener('keydown', e => { if(e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLightbox(Number(card.dataset.index)); }});

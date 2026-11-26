@@ -1,11 +1,11 @@
 const originalImages = [
   // עוגות מעוצבות ובנטו
+  ['cakes','עוגה צבעונית עם פרחים','https://files.cdn-files-a.com/uploads/12262818/800_6a560e7b68abb.png'],
   ['cakes','עוגה מעוצבת עם מספר 13','https://files.cdn-files-a.com/uploads/12262818/800_6a560e7b61a65.png'],
   ['cakes','עוגה ורודה עם זילופי קרם','https://files.cdn-files-a.com/uploads/12262818/800_6a5e11caa9d8f.png'],
   ['cakes','עוגת מיני ורודה ולבנה','https://files.cdn-files-a.com/uploads/12262818/800_6a560e7b644a6.png'],
   ['cakes','עוגת יום הולדת בעיצוב אישי','https://files.cdn-files-a.com/uploads/12262818/800_6a560e7b65d35.png'],
   ['cakes','עוגת יום הולדת עם שלט','https://files.cdn-files-a.com/uploads/12262818/800_6a560e7b6728b.png'],
-  ['cakes','עוגה צבעונית עם פרחים','https://files.cdn-files-a.com/uploads/12262818/800_6a560e7b68abb.png'],
   ['cakes','עוגת Happy Birthday עם סרטים','https://files.cdn-files-a.com/uploads/12262818/800_6a560e7b6a5a6.png'],
   ['cakes','עוגת מספרים לבנה וזהובה','https://files.cdn-files-a.com/uploads/12262818/800_6a560e7b6bc71.png'],
   ['cakes','עוגה ורודה עם קישוט סוכר','https://files.cdn-files-a.com/uploads/12262818/800_6a56102753a68.jpg'],

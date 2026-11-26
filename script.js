@@ -15,7 +15,6 @@ const originalImages = [
   ['cakes','עוגת יום הולדת ורודה','https://files.cdn-files-a.com/uploads/12262818/800_6acbbdd64132b.png'],
   ['cakes','עוגת יום הולדת עם סרט שחור','https://files.cdn-files-a.com/uploads/12262818/800_6acbbdd645414.png'],
   ['cakes','עוגת בת מצווה','https://files.cdn-files-a.com/uploads/12262818/800_6acbbdd647ade.png'],
-  ['cakes','עוגת המלכה עם כתר ופרחים צבעוניים','images/queen-cake.png','portrait-image'],
   // לב מתפוצץ
   ['heart','לב מתפוצץ במארז לבן','https://files.cdn-files-a.com/uploads/12262818/800_6a560f1eb1c73.png'],
   ['heart','לב מתפוצץ במארז כחול','https://files.cdn-files-a.com/uploads/12262818/800_6a560f1eb3bd5.png'],

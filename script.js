@@ -20,6 +20,7 @@ const originalImages = [
   ['heart','לב מתפוצץ במארז לבן וזהב','https://files.cdn-files-a.com/uploads/12262818/800_6a5f49e115b23.jpg'],
   ['heart','לב מתפוצץ עם פטישון','https://files.cdn-files-a.com/uploads/12262818/800_6ab3c87109fe9.png'],
   ['heart','לב מתפוצץ במארז זהוב','https://files.cdn-files-a.com/uploads/12262818/800_6ae7500a48b6b.png'],
+  ['heart','לב מתפוצץ זהב','images/לב מתפוצץ זהב.png'],
   // עוגות מספרים
   ['numbers','עוגת מספרים 18','https://files.cdn-files-a.com/uploads/12262818/800_6a560fc1a4f06.png'],
   ['numbers','עוגת מספרים עם קצפת וקישוטים','https://files.cdn-files-a.com/uploads/12262818/800_6a560fc1a81e3.png'],
@@ -47,6 +48,7 @@ const originalImages = [
   ['birthday','מגש מתוקים צבעוני','https://files.cdn-files-a.com/uploads/12262818/800_6a5645d53b879.png'],
   ['birthday','מארז מתוק לחגיגה','https://files.cdn-files-a.com/uploads/12262818/800_6a5645d53cd75.png'],
   ['birthday','קאפקייקס עם קרם תכלת','https://files.cdn-files-a.com/uploads/12262818/800_6a5645d53e0ea.png'],
+  ['birthday','סמאשקייק 60','images/סמאשקייק 60.png','portrait-image'],
   // מארזים מתוקים ומלוחים
   ['boxes','מארז ארוחת בוקר מפנק','https://files.cdn-files-a.com/uploads/12262818/800_6a5e13af0d29a.jpg'],
   ['boxes','מארז ארוחת בוקר אישי','https://files.cdn-files-a.com/uploads/12262818/800_6a5e13af0fffa.jpg'],

@@ -1,4 +1,8 @@
 const originalImages = [
+  // מובילים בראש הגלריה
+  ['heart','לב מתפוצץ זהב','images/לב מתפוצץ זהב.png'],
+  ['birthday','סמאשקייק 60','images/סמאשקייק 60.png','full-fit'],
+  ['desserts','מגדל מקרונים בקונוס','images/macaron-cone.png','full-fit'],
   // עוגות מעוצבות ובנטו
   ['cakes','עוגה צבעונית עם פרחים','https://files.cdn-files-a.com/uploads/12262818/800_6a560e7b68abb.png'],
   ['cakes','עוגה מעוצבת עם מספר 13','https://files.cdn-files-a.com/uploads/12262818/800_6a560e7b61a65.png'],
@@ -13,13 +17,11 @@ const originalImages = [
   ['cakes','עוגת יום הולדת ורודה','https://files.cdn-files-a.com/uploads/12262818/800_6acbbdd64132b.png'],
   ['cakes','עוגת בת מצווה','https://files.cdn-files-a.com/uploads/12262818/800_6acbbdd647ade.png'],
   // יום הולדת וקאפקייקס
-  ['birthday','סמאשקייק 60','images/סמאשקייק 60.png'],
   ['birthday','קאפקייק יום הולדת','https://files.cdn-files-a.com/uploads/12262818/800_6a5645d539b47.png'],
   ['birthday','מגש מתוקים צבעוני','https://files.cdn-files-a.com/uploads/12262818/800_6a5645d53b879.png'],
   ['birthday','מארז מתוק לחגיגה','https://files.cdn-files-a.com/uploads/12262818/800_6a5645d53cd75.png'],
   ['birthday','קאפקייקס עם קרם תכלת','https://files.cdn-files-a.com/uploads/12262818/800_6a5645d53e0ea.png'],
   // לב מתפוצץ
-  ['heart','לב מתפוצץ זהב','images/לב מתפוצץ זהב.png'],
   ['heart','לב מתפוצץ במארז לבן','https://files.cdn-files-a.com/uploads/12262818/800_6a560f1eb1c73.png'],
   ['heart','לב מתפוצץ במארז כחול','https://files.cdn-files-a.com/uploads/12262818/800_6a560f1eb3bd5.png'],
   ['heart','לב מתפוצץ ורוד ולבן','https://files.cdn-files-a.com/uploads/12262818/800_6a560f1eb6952.png'],
@@ -28,7 +30,6 @@ const originalImages = [
   ['heart','לב מתפוצץ עם פטישון','https://files.cdn-files-a.com/uploads/12262818/800_6ab3c87109fe9.png'],
   ['heart','לב מתפוצץ במארז זהוב','https://files.cdn-files-a.com/uploads/12262818/800_6ae7500a48b6b.png'],
   // קינוחים
-  ['desserts','מגדל מקרונים בקונוס','images/macaron-cone.png'],
   ['desserts','מארז קינוחים אישיים','https://files.cdn-files-a.com/uploads/12262818/800_6a5644f83a417.jpg'],
   ['desserts','עוגת מוס בשכבות בצורת לב','https://files.cdn-files-a.com/uploads/12262818/800_6a5644f83cc42.png'],
   ['desserts','קינוחי שוקולד אישיים','https://files.cdn-files-a.com/uploads/12262818/800_6a5644f83e9ba.png'],
@@ -66,7 +67,13 @@ const lightboxImage = lightbox.querySelector('img');
 const lightboxCaption = lightbox.querySelector('p');
 function renderGallery(filter='all') {
   visibleItems = originalImages.filter(item => filter === 'all' || item[0] === filter);
-  grid.innerHTML = visibleItems.map((item,index) => `<figure class="gallery-item ${item[3] || ''} ${index === 0 ? 'featured' : ''}" data-index="${index}" tabindex="0"><img loading="lazy" src="${item[2]}" alt="${item[1]}"><figcaption>${item[1]}</figcaption></figure>`).join('');
+  grid.innerHTML = visibleItems.map((item,index) => {
+    const isFullFit = item[3] === 'full-fit';
+    const isFeatured = index === 0 && !isFullFit;
+    const figureStyle = isFullFit ? ' style="background: #f5ebe6;"' : '';
+    const imgStyle = isFullFit ? ' style="object-fit: contain; padding: 8px;"' : '';
+    return `<figure class="gallery-item ${isFeatured ? 'featured' : ''}"${figureStyle} data-index="${index}" tabindex="0"><img loading="lazy" src="${item[2]}" alt="${item[1]}"${imgStyle}><figcaption>${item[1]}</figcaption></figure>`;
+  }).join('');
   grid.querySelectorAll('.gallery-item').forEach(card => {
     card.addEventListener('click', () => openLightbox(Number(card.dataset.index)));
     card.addEventListener('keydown', e => { if(e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLightbox(Number(card.dataset.index)); }});

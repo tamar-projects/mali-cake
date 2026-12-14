@@ -5,26 +5,21 @@ const originalImages = [
   ['cakes','עוגה ורודה עם זילופי קרם','https://files.cdn-files-a.com/uploads/12262818/800_6a5e11caa9d8f.png'],
   ['cakes','עוגת מיני ורודה ולבנה','https://files.cdn-files-a.com/uploads/12262818/800_6a560e7b644a6.png'],
   ['cakes','עוגת יום הולדת בעיצוב אישי','https://files.cdn-files-a.com/uploads/12262818/800_6a560e7b65d35.png'],
-  ['cakes','עוגת יום הולדת עם שלט','https://files.cdn-files-a.com/uploads/12262818/800_6a560e7b6728b.png'],
-  ['cakes','עוגת Happy Birthday עם סרטים','https://files.cdn-files-a.com/uploads/12262818/800_6a560e7b6a5a6.png'],
   ['cakes','עוגת מספרים לבנה וזהובה','https://files.cdn-files-a.com/uploads/12262818/800_6a560e7b6bc71.png'],
   ['cakes','עוגה ורודה עם קישוט סוכר','https://files.cdn-files-a.com/uploads/12262818/800_6a56102753a68.jpg'],
   ['cakes','עוגה צבעונית עם זילופי קרם','https://files.cdn-files-a.com/uploads/12262818/800_6a83837bf0fdb.png'],
   ['cakes','עוגה עם כתר וקישוטי זהב','https://files.cdn-files-a.com/uploads/12262818/800_6a83837bf2e2e.png'],
   ['cakes','עוגת יום הולדת לבנה','https://files.cdn-files-a.com/uploads/12262818/800_6ab3c858af958.png'],
   ['cakes','עוגת יום הולדת ורודה','https://files.cdn-files-a.com/uploads/12262818/800_6acbbdd64132b.png'],
-  ['cakes','עוגת יום הולדת עם סרט שחור','https://files.cdn-files-a.com/uploads/12262818/800_6acbbdd645414.png'],
   ['cakes','עוגת בת מצווה','https://files.cdn-files-a.com/uploads/12262818/800_6acbbdd647ade.png'],
   // לב מתפוצץ
   ['heart','לב מתפוצץ במארז לבן','https://files.cdn-files-a.com/uploads/12262818/800_6a560f1eb1c73.png'],
   ['heart','לב מתפוצץ במארז כחול','https://files.cdn-files-a.com/uploads/12262818/800_6a560f1eb3bd5.png'],
-  ['heart','לב מתפוצץ עם קישוטים ורודים','https://files.cdn-files-a.com/uploads/12262818/800_6a560f1eb50b7.png'],
   ['heart','לב מתפוצץ ורוד ולבן','https://files.cdn-files-a.com/uploads/12262818/800_6a560f1eb6952.png'],
   ['heart','לב מתפוצץ עם כיתוב אישי','https://files.cdn-files-a.com/uploads/12262818/800_6a560f1eb7fac.png'],
   ['heart','לב מתפוצץ במארז לבן וזהב','https://files.cdn-files-a.com/uploads/12262818/800_6a5f49e115b23.jpg'],
   ['heart','לב מתפוצץ עם פטישון','https://files.cdn-files-a.com/uploads/12262818/800_6ab3c87109fe9.png'],
   ['heart','לב מתפוצץ במארז זהוב','https://files.cdn-files-a.com/uploads/12262818/800_6ae7500a48b6b.png'],
-  ['heart','לב מתפוצץ במארז זהב','https://files.cdn-files-a.com/uploads/12262818/800_6ae7500a4bc6a.png'],
   // עוגות מספרים
   ['numbers','עוגת מספרים 18','https://files.cdn-files-a.com/uploads/12262818/800_6a560fc1a4f06.png'],
   ['numbers','עוגת מספרים עם קצפת וקישוטים','https://files.cdn-files-a.com/uploads/12262818/800_6a560fc1a81e3.png'],
@@ -52,16 +47,13 @@ const originalImages = [
   ['birthday','מגש מתוקים צבעוני','https://files.cdn-files-a.com/uploads/12262818/800_6a5645d53b879.png'],
   ['birthday','מארז מתוק לחגיגה','https://files.cdn-files-a.com/uploads/12262818/800_6a5645d53cd75.png'],
   ['birthday','קאפקייקס עם קרם תכלת','https://files.cdn-files-a.com/uploads/12262818/800_6a5645d53e0ea.png'],
-  ['birthday','עוגת יום הולדת מעוצבת','https://files.cdn-files-a.com/uploads/12262818/800_6a560e7b65d35.png'],
-  // מארזים מתוקים ומלוחים + התמונות שהמשתמשת שלחה
+  // מארזים מתוקים ומלוחים
   ['boxes','מארז ארוחת בוקר מפנק','https://files.cdn-files-a.com/uploads/12262818/800_6a5e13af0d29a.jpg'],
   ['boxes','מארז ארוחת בוקר אישי','https://files.cdn-files-a.com/uploads/12262818/800_6a5e13af0fffa.jpg'],
   ['boxes','מארז מלוח עם מאפים','https://files.cdn-files-a.com/uploads/12262818/800_6a5e13af11f05.jpg'],
   ['boxes','מארז אירוח מגוון','https://files.cdn-files-a.com/uploads/12262818/800_6a5e13af13add.jpg'],
   ['boxes','מארז קינוחים עשיר','https://files.cdn-files-a.com/uploads/12262818/800_6adb43d620144.png'],
-  ['boxes','מארז מתוקים אישי','https://files.cdn-files-a.com/uploads/12262818/800_6adb43e9c76ee.jpg'],
-  ['boxes','מארז הקינוחים ששלחת','images/dessert-box-user.png'],
-  ['desserts','מיני המאפים ששלחת','images/mini-desserts-user.png']
+  ['boxes','מארז קינוחים חגיגי','images/dessert-box-user.png']
 ];
 const grid = document.getElementById('galleryGrid');
 const filterButtons = [...document.querySelectorAll('.filter')];

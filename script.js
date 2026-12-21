@@ -3,6 +3,15 @@ const originalImages = [
   ['heart','לב מתפוצץ זהב','images/לב מתפוצץ זהב.png'],
   ['birthday','סמאשקייק 60','images/סמאשקייק 60.png','full-fit'],
   ['desserts','מגדל מקרונים בקונוס','images/macaron-cone.png','full-fit'],
+  // תמונות חדשות (מארזים, מלוחים ולבבות מתפוצצים)
+  ['heart','מארז 3 לבבות מתפוצצים','images/עיצוב ללא שם (67) (1).png'],
+  ['heart','לבבות מתפוצצים','images/לבבות מתפוצצים 3.png'],
+  ['heart','לב מתפוצץ חום ברונזה','images/לב מתפוצץ חום ברונזה.png'],
+  ['heart','לב מתפוצץ זהב (2)','images/לב מתפוצץ זהב (2) (1).png'],
+  ['boxes','לחמניות ביס','images/לחמניות ביס.png'],
+  ['boxes','פוקאצ\'ות','images/פוקאצ\'ות.png'],
+  ['boxes','פיתה קריספי','images/פיתה קריספי.png'],
+  ['boxes','קוראסון מלא','images/קוראסון מלא.png'],
   // עוגות מעוצבות ובנטו
   ['cakes','עוגה צבעונית עם פרחים','https://files.cdn-files-a.com/uploads/12262818/800_6a560e7b68abb.png'],
   ['cakes','עוגה מעוצבת עם מספר 13','https://files.cdn-files-a.com/uploads/12262818/800_6a560e7b61a65.png'],
